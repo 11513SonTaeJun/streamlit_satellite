@@ -8,7 +8,7 @@ import os
 
 # 1. 페이지 기본 설정 및 모던 다크 테마 디자인
 st.set_page_config(
-    page_title="현대 인공위성 종류 분석 앱",
+    page_title="현대 인공위성 정보의 서재",
     page_icon="🛰️",
     layout="wide"
 )
@@ -91,8 +91,8 @@ if df_app is None:
     st.stop()
 
 # 3. 메인 헤더 레이아웃
-st.title("🛰️ 현대 인공위성 종류 분석 및 시각화 시스템")
-st.write("K-Means 군집 분석 모델 기반 궤도 데이터 탐색 웹 애플리케이션")
+st.title("🛰️ 현대 인공위성 정보의 서재")
+st.write("군집 데이터 기반 인공위성 특징 및 역할 확인 웹앱")
 st.write("---")
 
 # 4. 사용자가 요청한 대분류 폴더 리스트 구조화
