@@ -5,4 +5,4 @@ rasterio
 geopandas
 folium
 streamlit-folium
-matplotlib
+plotly
